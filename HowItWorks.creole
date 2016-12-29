@@ -1,5 +1,3 @@
-#summary How module works
-
 == Introduction ==
 
 This section explains briefly how module is able to work and activate customer accounts using activation links. This knowledge is not required to be able to use module, I am posting this section as curio.
