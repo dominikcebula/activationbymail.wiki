@@ -1,0 +1,37 @@
+#summary This documents shows how to install activationbymail module.
+#labels installation,instruction,documentation
+
+== Installation ==
+
+You can use two methods to install activationbymail module:
+ # Automatic
+ # Manual
+
+Automatic installation is more user friendly and does not require you to access your prestashop installation via FTP or SSH, I would recommend this installation method for non-technical users. If this method will fail to install module, please use manual installation.
+
+Manual installation is more 'bullet proof' but requires some technical knowledge. It is a good installation method for people who has some technical knowledge and knows how to access prestashop installation via FTP or SSH.
+
+== Automatic Installation Method ==
+
+ # Go to Downloads section and choose version of the module that matches your prestashop version.
+ # Download zip file to your local disk.
+ # The name of the downloaded file should be activationbymail_YYYY_MM_DD.zip, where YYYY - year, MM - month, DD - day of the release.
+ # Go to your prestashop and login to administration panel.
+ # Go to 'modules tab'.
+ # Click 'add new module' option.
+ # Browse for activationbymail.zip file from your local disk and click 'upload this module'.
+ # If prestashop has successfully added activationbymail module you should be able to see it in 'modules tab' under Administration or Tools category. If you can not find activationbymodule there, that means that module was not successfully added, please consult official Prestashop documentation too find solution to your problem.
+ # If you can see activationbymail module under Administration or Tools category, you can click install option.
+ # After clicking install option you should see installation confirmation dialog.
+
+== Manual Installation Method ==
+
+ # Connect remotely to the server using protocol that allows you transferring files, you can use FTP, SFTP, SCP or login using SSH and use wget to download module from google code.
+ # Find out the location on the remote server where your prestashop instance is installed, it can be something like /var/www/prestashop, /home/user/public_html/prestashop, /home/user/mydomain/public_html/prestashop etc.
+ # Download zip archive from Downloads section for your version of Prestashop
+ # Extract locally zip archive from Downloads section, you should see activationbymail folder.
+ # Upload activationbymail folder to the modules directory of prestashop directory, so the full path will be something like /home/user/public_html/prestashop/modules/activationbymail.
+ # Go to 'module tab'.
+ # Under Administration or Tools tab find activationbymail module.
+ # Click install button.
+ # Information about successful installation should be visible in the top of the page.
