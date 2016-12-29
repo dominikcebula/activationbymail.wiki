@@ -1,7 +1,4 @@
-#summary This documents shows how to install activationbymail module.
-#labels installation,instruction,documentation
-
-== Installation ==
+== General Info ==
 
 You can use two methods to install activationbymail module:
  # Automatic
